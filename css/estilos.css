@@ -146,6 +146,29 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+.badge-prioridad {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  background-color: #e2e8f0;
+  color: var(--color-texto);
+}
+
+.badge-prioridad.prioridad-alta {
+  background-color: #cdf5d0;
+  color: var(--color-texto);
+}
+
+.badge-prioridad.prioridad-baja {
+  background-color: #ff6868;
+  color: var(--color-texto);
+}
+
 @media (min-width: 768px) {
   body {
     padding: 2.5rem;

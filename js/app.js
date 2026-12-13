@@ -27,3 +27,4 @@ function listar() {
     console.log(`${t.titulo} (${t.prioridad}) - ${t.estado}`);
   }
 }
+

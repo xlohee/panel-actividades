@@ -38,7 +38,7 @@ footer {
   color: #64748b;
 }
 
-.lista-tareas {
+#lista-tareas {
   list-style: none;
   padding: 0;
   margin: 0 0 2rem 0;
@@ -47,7 +47,7 @@ footer {
   gap: 1rem;
 }
 
-.lista-tareas li,
+#lista-tareas li,
 .tarjeta-actividad {
   font-family: "Times New Roman", Times, serif;
   background-color: var(--color-fondo-tarjeta);
@@ -57,14 +57,14 @@ footer {
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.lista-tareas li:hover,
+#lista-tareas li:hover,
 .tarjeta-actividad:hover {
   transform: translateY(-3px);
   box-shadow: 0 8px 16px rgba(23, 32, 51, 0.08);
   border-color: var(--color-rosado);
 }
 
-.lista-tareas li:focus-visible,
+#lista-tareas li:focus-visible,
 .tarjeta-actividad:focus-visible {
   outline: 3px solid var(--color-foco);
   outline-offset: 2px;

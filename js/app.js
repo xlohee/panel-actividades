@@ -1,5 +1,5 @@
 
-const tareas = [
+let tareas = [
   { titulo: "Tomar Examen 1", prioridad: "alta", estado: "pendiente" },
   { titulo: "Comprar hilo dental", prioridad: "baja", estado: "completada" },
 ];
@@ -95,4 +95,17 @@ lista.addEventListener("click", (e) => {
   }
 });
 
-renderTareas();
+async function cargarTareas() {
+  try {
+    const respuesta = await fetch("datos/actividades.json");
+    if (!respuesta.ok) {
+      throw new Error("No se pudo cargar");
+    }
+    tareas = await respuesta.json();
+    renderTareas();
+  } catch (error) {
+    aviso.textContent = "No se pudieron cargar las tareas. Intenta recargar.";
+  }
+}
+
+cargarTareas();

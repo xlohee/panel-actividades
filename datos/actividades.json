@@ -1,0 +1,4 @@
+[
+  { "titulo": "Tomar Examen 1", "prioridad": "alta", "estado": "pendiente" },
+  { "titulo": "Comprar hilo dental", "prioridad": "baja", "estado": "pendiente" }
+]

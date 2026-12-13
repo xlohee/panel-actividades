@@ -1,4 +1,4 @@
 [
-  { "titulo": "Tomar Examen 1", "prioridad": "alta", "estado": "pendiente" },
-  { "titulo": "Comprar hilo dental", "prioridad": "baja", "estado": "pendiente" }
+  { "titulo": "Comprar leche", "prioridad": "alta", "estado": "pendiente" },
+  { "titulo": "Hacer Transferencia", "prioridad": "baja", "estado": "pendiente" }
 ]
